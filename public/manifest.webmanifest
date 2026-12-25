@@ -1,0 +1,18 @@
+{
+  "name": "Pawshift — Sky-Isle Cat Adventure",
+  "short_name": "Pawshift",
+  "description": "Explore floating sky-isles and solve cozy 3D puzzles with your team of magical cats!",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#7ec8f2",
+  "theme_color": "#62b9ef",
+  "icons": [
+    {
+      "src": "./icons/pawshift-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58b8f5" />
+      <stop offset="100%" stop-color="#9ee0ff" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe074" />
+      <stop offset="100%" stop-color="#ff9f43" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)" />
+  <circle cx="256" cy="272" r="160" fill="#ffffff" fill-opacity="0.22" />
+  <!-- Cat ears -->
+  <path d="M150 225 L170 112 L245 182 Z" fill="url(#gold)" stroke="#5c3518" stroke-width="14" stroke-linejoin="round" />
+  <path d="M362 225 L342 112 L267 182 Z" fill="url(#gold)" stroke="#5c3518" stroke-width="14" stroke-linejoin="round" />
+  <path d="M172 195 L182 140 L225 178 Z" fill="#ffb8c6" />
+  <path d="M340 195 L330 140 L287 178 Z" fill="#ffb8c6" />
+  <!-- Cat head -->
+  <ellipse cx="256" cy="272" rx="126" ry="108" fill="url(#gold)" stroke="#5c3518" stroke-width="14" />
+  <!-- Forehead stripes -->
+  <path d="M256 172 L256 204 M230 180 L236 204 M282 180 L276 204" stroke="#d97524" stroke-width="12" stroke-linecap="round" />
+  <!-- Eyes -->
+  <ellipse cx="208" cy="264" rx="18" ry="22" fill="#2c2137" />
+  <ellipse cx="304" cy="264" rx="18" ry="22" fill="#2c2137" />
+  <circle cx="202" cy="256" r="6" fill="#ffffff" />
+  <circle cx="298" cy="256" r="6" fill="#ffffff" />
+  <!-- Rosy cheeks -->
+  <ellipse cx="172" cy="292" rx="18" ry="10" fill="#ff8fa3" fill-opacity="0.7" />
+  <ellipse cx="340" cy="292" rx="18" ry="10" fill="#ff8fa3" fill-opacity="0.7" />
+  <!-- Nose & smile -->
+  <polygon points="246,288 266,288 256,300" fill="#ff7b93" />
+  <path d="M236 308 Q246 322 256 308 Q266 322 276 308" fill="none" stroke="#5c3518" stroke-width="8" stroke-linecap="round" />
+  <!-- Star collar charm -->
+  <polygon points="256,374 268,398 294,402 275,420 280,446 256,433 232,446 237,420 218,402 244,398" fill="#fff275" stroke="#5c3518" stroke-width="8" stroke-linejoin="round" />
+</svg>

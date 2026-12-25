@@ -1,0 +1,185 @@
+{
+  "id": "meadow-2",
+  "name": "Heavy Paws",
+  "subtitle": "Sunlit Meadows · Level 2",
+  "biome": "sunlit-meadows",
+  "starterActors": ["explorer", "pip"],
+  "spawnPoint": [0, 0, 9.2],
+  "fallY": -6,
+  "cameraYaw": 0.3,
+  "platforms": [
+    {
+      "id": "start",
+      "position": [0, 0, 8.0],
+      "size": [9, 7],
+      "thickness": 2.0,
+      "style": "grass"
+    },
+    {
+      "id": "entry-bridge",
+      "position": [0, 0, 3.0],
+      "size": [3.8, 3.4],
+      "thickness": 0.45,
+      "style": "wood"
+    },
+    {
+      "id": "court",
+      "position": [0, 0, -4.5],
+      "size": [14, 12],
+      "thickness": 2.2,
+      "style": "grass"
+    },
+    {
+      "id": "bridge-pip",
+      "position": [9.0, 0, -5.0],
+      "size": [4.4, 3.2],
+      "thickness": 0.4,
+      "style": "bridge",
+      "requiresSignal": "sig-crate-plate"
+    },
+    {
+      "id": "east-isle",
+      "position": [13.5, 0, -5.0],
+      "size": [5.6, 6.2],
+      "thickness": 2.0,
+      "style": "grass"
+    },
+    {
+      "id": "chamber",
+      "position": [13.5, 0, -14.5],
+      "size": [6.2, 6.2],
+      "thickness": 2.0,
+      "style": "stone"
+    },
+    {
+      "id": "bridge-goal",
+      "position": [0, 0, -12.5],
+      "size": [3.8, 4.4],
+      "thickness": 0.4,
+      "style": "bridge",
+      "requiresSignal": "sig-goal-bridge"
+    },
+    {
+      "id": "goal-isle",
+      "position": [0, 0, -18.0],
+      "size": [8, 7],
+      "thickness": 2.2,
+      "style": "grass"
+    }
+  ],
+  "vents": [
+    {
+      "id": "vent-secret",
+      "entryA": [13.5, 0, -7.2],
+      "entryB": [13.5, 0, -12.2],
+      "style": "stone-pipe"
+    }
+  ],
+  "crates": [
+    {
+      "id": "crate-1",
+      "position": [-3.5, 0, -4.5],
+      "size": 1.3,
+      "heavy": true
+    }
+  ],
+  "plates": [
+    {
+      "id": "plate-heavy-1",
+      "position": [-3.5, 0, -8.2],
+      "radius": 1.15,
+      "signalId": "sig-crate-plate",
+      "requiresHeavy": true
+    },
+    {
+      "id": "plate-heavy-2",
+      "position": [3.2, 0, -8.2],
+      "radius": 1.15,
+      "signalId": "sig-heavy-hold",
+      "requiresHeavy": true
+    }
+  ],
+  "switches": [
+    {
+      "id": "sw-chamber",
+      "position": [13.5, 0, -15.0],
+      "signalId": "sig-chamber",
+      "kind": "paw-button",
+      "label": "Press Vault Button"
+    }
+  ],
+  "signalGates": [
+    {
+      "outputSignal": "sig-goal-bridge",
+      "requireAll": ["sig-chamber", "sig-heavy-hold"]
+    }
+  ],
+  "rescueCats": [
+    {
+      "catId": "bruno",
+      "position": [0, 0, -1.6],
+      "greeting": "Mrow! I'm Bruno the Maine Coon! Walk into heavy stone crates with me to push them, or park me on heavy plates!"
+    }
+  ],
+  "treats": [
+    { "id": "m2-treat-1", "position": [5.4, 0, -0.4] },
+    { "id": "m2-treat-2", "position": [14.6, 0, -3.2] },
+    { "id": "m2-treat-3", "position": [15.2, 0, -16.0] }
+  ],
+  "goal": {
+    "position": [0, 0, -18.5]
+  },
+  "props": [
+    { "kind": "tree", "position": [-3.2, 0, 10.2], "scale": 0.95 },
+    { "kind": "tree", "position": [3.4, 0, 10.0], "scale": 0.85 },
+    { "kind": "rock", "position": [5.5, 0, 0.8], "scale": 0.9 },
+    { "kind": "pine", "position": [-5.8, 0, -0.5], "scale": 0.95 },
+    { "kind": "flower-patch", "position": [-5.4, 0, -9.2], "scale": 1.1 },
+    { "kind": "lantern", "position": [-2.2, 0, -10.0], "scale": 0.9 },
+    { "kind": "lantern", "position": [2.2, 0, -10.0], "scale": 0.9 },
+    { "kind": "bush", "position": [11.6, 0, -3.2], "scale": 0.9 },
+    { "kind": "tree", "position": [-3.0, 0, -19.8], "scale": 0.95 },
+    { "kind": "tree", "position": [3.0, 0, -19.8], "scale": 0.9 }
+  ],
+  "hints": [
+    {
+      "id": "m2-hint-1",
+      "completeWhenCatUnlocked": "bruno",
+      "recommendedActor": "explorer",
+      "tier1Focus": [0, 0, -1.6],
+      "tier2Tip": "Cross the wooden bridge to befriend Bruno the Maine Coon!",
+      "tier3Target": [0, 0, -1.6]
+    },
+    {
+      "id": "m2-hint-2",
+      "completeWhenSignal": "sig-crate-plate",
+      "recommendedActor": "bruno",
+      "tier1Focus": [-3.5, 0, -8.2],
+      "tier2Tip": "Switch to Bruno and push the paw-carved stone crate north onto the heavy pressure plate.",
+      "tier3Target": [-3.5, 0, -4.5]
+    },
+    {
+      "id": "m2-hint-3",
+      "completeWhenSignal": "sig-chamber",
+      "recommendedActor": "pip",
+      "tier1Focus": [13.5, 0, -15.0],
+      "tier2Tip": "Switch to Pip, cross the east bridge, squeeze through the stone pipe, and press the vault button!",
+      "tier3Target": [13.5, 0, -7.2]
+    },
+    {
+      "id": "m2-hint-4",
+      "completeWhenSignal": "sig-heavy-hold",
+      "recommendedActor": "bruno",
+      "tier1Focus": [3.2, 0, -8.2],
+      "tier2Tip": "Now park Bruno on the second heavy stone plate on the right side of the courtyard!",
+      "tier3Target": [3.2, 0, -8.2]
+    },
+    {
+      "id": "m2-hint-5",
+      "recommendedActor": "explorer",
+      "tier1Focus": [0, 0, -18.5],
+      "tier2Tip": "With Bruno holding the plate, switch to Milo and walk across to ring the Star Bell!",
+      "tier3Target": [0, 0, -18.5]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "meadow-1",
+  "name": "Meadow Gate",
+  "subtitle": "Sunlit Meadows · Level 1",
+  "biome": "sunlit-meadows",
+  "starterActors": ["explorer", "pip"],
+  "spawnPoint": [0, 0, 7.2],
+  "fallY": -6,
+  "cameraYaw": 0.28,
+  "platforms": [
+    {
+      "id": "start",
+      "position": [0, 0, 6.5],
+      "size": [10, 7],
+      "thickness": 2.0,
+      "style": "grass"
+    },
+    {
+      "id": "pip-isle",
+      "position": [-9.5, 0, -2.5],
+      "size": [6.5, 6.5],
+      "thickness": 2.0,
+      "style": "grass"
+    },
+    {
+      "id": "bridge-1",
+      "position": [0, 0, 1.0],
+      "size": [3.4, 4.4],
+      "thickness": 0.4,
+      "style": "bridge",
+      "requiresSignal": "sig-bridge-1"
+    },
+    {
+      "id": "mid",
+      "position": [0, 0, -5.0],
+      "size": [10, 8],
+      "thickness": 2.0,
+      "style": "grass"
+    },
+    {
+      "id": "east-nook",
+      "position": [9.5, 0, -5.0],
+      "size": [5.8, 6.2],
+      "thickness": 2.0,
+      "style": "grass"
+    },
+    {
+      "id": "bridge-2",
+      "position": [0, 0, -11.0],
+      "size": [3.4, 4.4],
+      "thickness": 0.4,
+      "style": "bridge",
+      "requiresSignal": "sig-final"
+    },
+    {
+      "id": "goal-isle",
+      "position": [0, 0, -16.5],
+      "size": [8, 7],
+      "thickness": 2.2,
+      "style": "grass"
+    }
+  ],
+  "vents": [
+    {
+      "id": "vent-1",
+      "entryA": [-3.4, 0, 4.2],
+      "entryB": [-7.4, 0, -0.5],
+      "style": "log"
+    },
+    {
+      "id": "vent-2",
+      "entryA": [3.6, 0, -4.6],
+      "entryB": [7.5, 0, -4.6],
+      "style": "log"
+    }
+  ],
+  "plates": [
+    {
+      "id": "plate-east",
+      "position": [9.8, 0, -5.0],
+      "radius": 1.15,
+      "signalId": "sig-east-plate",
+      "requiresHeavy": false
+    }
+  ],
+  "switches": [
+    {
+      "id": "sw-bridge-1",
+      "position": [-9.2, 0, -2.4],
+      "signalId": "sig-bridge-1",
+      "kind": "paw-button",
+      "label": "Press Paw Button"
+    },
+    {
+      "id": "sw-crank",
+      "position": [-2.8, 0, -6.6],
+      "signalId": "sig-crank",
+      "kind": "crank",
+      "requiredAbility": "crank",
+      "label": "Turn Brass Crank"
+    }
+  ],
+  "signalGates": [
+    {
+      "outputSignal": "sig-final",
+      "requireAll": ["sig-crank", "sig-east-plate"]
+    }
+  ],
+  "treats": [
+    { "id": "m1-treat-1", "position": [-11.0, 0, -4.2] },
+    { "id": "m1-treat-2", "position": [-3.4, 0, -2.3] },
+    { "id": "m1-treat-3", "position": [11.0, 0, -6.8] }
+  ],
+  "goal": {
+    "position": [0, 0, -17.2]
+  },
+  "props": [
+    { "kind": "tree", "position": [3.8, 0, 8.6], "scale": 1.0 },
+    { "kind": "tree", "position": [-3.9, 0, 8.8], "scale": 0.85 },
+    { "kind": "flower-patch", "position": [2.2, 0, 5.4], "scale": 1.0 },
+    { "kind": "bush", "position": [-11.2, 0, -0.8], "scale": 0.9 },
+    { "kind": "lantern", "position": [-2.0, 0, 3.6], "scale": 0.9 },
+    { "kind": "lantern", "position": [2.0, 0, 3.6], "scale": 0.9 },
+    { "kind": "pine", "position": [-3.8, 0, -7.8], "scale": 0.9 },
+    { "kind": "tree", "position": [10.8, 0, -2.8], "scale": 0.85 },
+    { "kind": "lantern", "position": [-2.4, 0, -14.2], "scale": 0.9 },
+    { "kind": "lantern", "position": [2.4, 0, -14.2], "scale": 0.9 },
+    { "kind": "flower-patch", "position": [2.4, 0, -17.8], "scale": 1.1 },
+    { "kind": "tree", "position": [-2.8, 0, -18.5], "scale": 0.9 }
+  ],
+  "hints": [
+    {
+      "id": "m1-hint-1",
+      "completeWhenSignal": "sig-bridge-1",
+      "recommendedActor": "pip",
+      "tier1Focus": [-3.4, 0, 4.2],
+      "tier2Tip": "Switch to Pip the Tiny Kitten and squeeze through the glowing hollow log to reach the paw button!",
+      "tier3Target": [-3.4, 0, 4.2]
+    },
+    {
+      "id": "m1-hint-2",
+      "completeWhenSignal": "sig-crank",
+      "recommendedActor": "explorer",
+      "tier1Focus": [-2.8, 0, -6.6],
+      "tier2Tip": "Cross the golden bridge as Milo and turn the brass crank on the middle island.",
+      "tier3Target": [-2.8, 0, -6.6]
+    },
+    {
+      "id": "m1-hint-3",
+      "completeWhenSignal": "sig-east-plate",
+      "recommendedActor": "pip",
+      "tier1Focus": [9.8, 0, -5.0],
+      "tier2Tip": "Call your team to the middle island, switch to Pip, squeeze through the east log, and park on the pressure plate!",
+      "tier3Target": [3.6, 0, -4.6]
+    },
+    {
+      "id": "m1-hint-4",
+      "recommendedActor": "explorer",
+      "tier1Focus": [0, 0, -17.2],
+      "tier2Tip": "Leave Pip parked on the plate, switch back to Milo, and walk across to ring the Star Bell!",
+      "tier3Target": [0, 0, -17.2]
+    }
+  ]
+}

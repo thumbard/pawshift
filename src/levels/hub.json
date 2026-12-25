@@ -1,0 +1,106 @@
+{
+  "id": "hub",
+  "name": "Cat Sanctuary Isle",
+  "subtitle": "Home of the Sky-Isle Team",
+  "biome": "sanctuary",
+  "isHub": true,
+  "starterActors": ["explorer", "pip"],
+  "spawnPoint": [0, 0, 3.6],
+  "fallY": -6,
+  "cameraYaw": 0,
+  "platforms": [
+    {
+      "id": "sanctuary-main",
+      "position": [0, 0, 0],
+      "size": [19, 17],
+      "thickness": 2.4,
+      "style": "grass"
+    },
+    {
+      "id": "sanctuary-plaza",
+      "position": [0, 0.04, 0.5],
+      "size": [7.5, 6.5],
+      "thickness": 0.25,
+      "style": "stone"
+    },
+    {
+      "id": "pond",
+      "position": [-2.6, 0.02, 6.4],
+      "size": [4.2, 2.8],
+      "thickness": 0.2,
+      "style": "water",
+      "isWater": true
+    }
+  ],
+  "portals": [
+    {
+      "id": "portal-meadow-1",
+      "position": [-5.2, 0, -2.0],
+      "targetLevelId": "meadow-1",
+      "label": "Meadow Gate",
+      "subtitle": "Level 1 · Pip",
+      "color": "#4ade80"
+    },
+    {
+      "id": "portal-meadow-2",
+      "position": [0, 0, -5.6],
+      "targetLevelId": "meadow-2",
+      "label": "Heavy Paws",
+      "subtitle": "Level 2 · Meet Bruno",
+      "color": "#f59e0b",
+      "requiredCompletedLevelId": "meadow-1",
+      "lockedReason": "Ring the Star Bell in Meadow Gate first!"
+    },
+    {
+      "id": "portal-meadow-3",
+      "position": [5.2, 0, -2.0],
+      "targetLevelId": "meadow-3",
+      "label": "Breeze Spire",
+      "subtitle": "Level 3 · Meet Zephyr",
+      "color": "#38bdf8",
+      "requiredCompletedLevelId": "meadow-2",
+      "lockedReason": "Ring the Star Bell in Heavy Paws first!"
+    },
+    {
+      "id": "portal-coral-teaser",
+      "position": [-6.4, 0, 4.6],
+      "label": "Coral Lagoon",
+      "subtitle": "Biome 2 · Marina",
+      "color": "#2ec4b6",
+      "lockedReason": "Coming soon in Biome 2 with Marina the Swimming Cat!"
+    },
+    {
+      "id": "portal-cloudtop-teaser",
+      "position": [6.4, 0, 4.6],
+      "label": "Cloudtop Ruins",
+      "subtitle": "Biome 3 · Coming Soon",
+      "color": "#a78bfa",
+      "lockedReason": "Coming soon in Biome 3!"
+    }
+  ],
+  "props": [
+    { "kind": "lighthouse", "position": [-6.8, 0, -5.8], "scale": 0.95 },
+    { "kind": "cat-house", "position": [6.4, 0, -5.6], "scale": 1.05, "rotationY": -0.5 },
+    { "kind": "windmill", "position": [7.2, 0, 1.4], "scale": 0.85, "rotationY": -0.7 },
+    { "kind": "waterfall", "position": [-2.6, 0, 8.5], "scale": 1.0 },
+    { "kind": "tree", "position": [-8.0, 0, 0.8], "scale": 1.05 },
+    { "kind": "tree", "position": [8.1, 0, -2.5], "scale": 0.9, "color": "#64c957" },
+    { "kind": "pine", "position": [-4.2, 0, -7.0], "scale": 0.95 },
+    { "kind": "pine", "position": [4.2, 0, -7.0], "scale": 1.0 },
+    { "kind": "flower-patch", "position": [-2.4, 0, -2.6], "scale": 1.1 },
+    { "kind": "flower-patch", "position": [2.8, 0, 2.8], "scale": 1.0 },
+    { "kind": "lantern", "position": [-3.0, 0, 2.0], "scale": 0.95 },
+    { "kind": "lantern", "position": [3.0, 0, 2.0], "scale": 0.95 },
+    { "kind": "bush", "position": [1.8, 0, 6.4], "scale": 1.1 },
+    { "kind": "rock", "position": [-7.4, 0, 6.8], "scale": 0.9 }
+  ],
+  "hints": [
+    {
+      "id": "hub-hint-1",
+      "recommendedActor": "explorer",
+      "tier1Focus": [-5.2, 0, -2.0],
+      "tier2Tip": "Walk up to a glowing portal arch and tap Action to visit an island!",
+      "tier3Target": [-5.2, 0, -2.0]
+    }
+  ]
+}
